@@ -118,3 +118,4 @@ Staying protected from camera phishing attacks requires awareness and careful ha
 ## 📌 Final Advice
 
 Awareness is the strongest defense. If something feels unusual or unnecessary, it is safer to deny access and verify the source before proceeding.
+
